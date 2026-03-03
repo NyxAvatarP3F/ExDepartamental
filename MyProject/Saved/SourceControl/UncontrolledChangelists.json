@@ -1,0 +1,26 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/MVII/cubo.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/FbxScene_cubo.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/TopDown/Maps/TopDownMap/B/G4/3CBV8RU3HTQ99M3VH29F38.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/MVII/pCube13.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/standardSurface1.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/MVII/standardSurface1.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Pruebademovimiento.umap",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Blueprints/Character.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/Alpha_Body_MAT.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/Alpha_Joints_MAT.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/Alpha_Surface.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/Alpha_Surface_Skeleton.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/character.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Characters/FbxScene_character.uasset",
+				"C:/Users/G/Documents/Unreal Projects/MyProject/Content/Blueprints/mododejuego.uasset"
+			]
+		}
+	]
+}
